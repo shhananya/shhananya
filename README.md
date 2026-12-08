@@ -2,7 +2,7 @@
 
 Final-year B.Tech Computer Science student at **Amity University Punjab** (graduating 2027), interested in **AI/ML, data analytics and automation**.
 
-- 🔬 Research intern at **Padre Conceição College of Engineering (PCCE), Goa** — explainable audio deepfake detection with spectrogram transformers (PyTorch)
+- 🔬 Research intern 
 - 🤖 Built an **AI email assistant** with n8n, Gemini and the Gmail API
 - 📊 Comfortable with Python, SQL, Excel and Power BI for data analysis and reporting
 - 🌍 Open to **remote** internships and roles
